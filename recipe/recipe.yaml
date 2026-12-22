@@ -24,7 +24,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - fastcore >=2.3.28
-    - jety >=0.1.2
+    - jety >=0.1.4
 
 tests:
   - python:
