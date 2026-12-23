@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.5"
+  version: "0.1.6"
 
 package:
   name: ipycore
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/i/ipycore/ipycore-${{ version }}.tar.gz
-  sha256: ce7b41be429e983b24a8b3229adb0f3ad1ff93e4dc633904784284dd39be3c19
+  sha256: ece937919f1c72a024a64afb9a62141f029d33824afbf1cbcffb967bbed0dec7
 
 build:
   number: 0
