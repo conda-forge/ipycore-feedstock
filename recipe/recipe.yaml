@@ -12,7 +12,7 @@ source:
   sha256: fb2288174e78dcf72a630e88840c813df185349a6124c4ecd3e910ef1bc89f5e
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
 
@@ -23,8 +23,8 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - fastcore >=2.3.28
-    - jety >=0.1.4
+    - fastcore >=2.3.22
+    - jety >=0.1.1
 
 tests:
   - python:
