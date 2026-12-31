@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/i/ipycore/ipycore-${{ version }}.tar.gz
-  sha256: 482e8db7de27348fe6cfcb150a6eff0238e851e51dd71bb5728ecf5461b8cbd7
+  sha256: 81e8c0381fee54d4806ba69251774666a698727dcbdffdd46779841d2d852cab
 
 build:
   number: 0
