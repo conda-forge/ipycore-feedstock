@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.14"
+  version: "0.1.15"
 
 package:
   name: ipycore
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/i/ipycore/ipycore-${{ version }}.tar.gz
-  sha256: 355d61b436511acbe07765f7c214e649d3c3ca346a71f8f207dd75589623e27c
+  sha256: 5f5480dcc76ad52e2f09bdab803dd2d0a50fd54870a890c19f2fed62a3d65741
 
 build:
   number: 0
@@ -23,7 +23,7 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - fastcore >=2.3.48
+    - fastcore >=2.3.49
     - jety >=0.1.8
 
 tests:
