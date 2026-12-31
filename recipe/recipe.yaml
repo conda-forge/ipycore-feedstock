@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.13"
+  version: "0.1.1"
 
 package:
   name: ipycore
@@ -23,8 +23,8 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - fastcore >=2.3.45
-    - jety >=0.1.8
+    - fastcore >=2.3.27
+    - jety >=0.1.2
 
 tests:
   - python:
